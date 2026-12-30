@@ -10,6 +10,7 @@ Hands-on notebooks for the Detailed lessons of AI Foundations Coach. Each lesson
 | 3. Neural networks | [3-neuralnetworks.ipynb](https://colab.research.google.com/github/ashishisme/AI-Learning-Mod-notebooks/blob/main/3-neuralnetworks.ipynb) |
 | 4. Computer vision | [4-computervision.ipynb](https://colab.research.google.com/github/ashishisme/AI-Learning-Mod-notebooks/blob/main/4-computervision.ipynb) |
 | 5. Natural language processing | [5-nlp.ipynb](https://colab.research.google.com/github/ashishisme/AI-Learning-Mod-notebooks/blob/main/5-nlp.ipynb) |
+| 6. Generative AI | [6-genai.ipynb](https://colab.research.google.com/github/ashishisme/AI-Learning-Mod-notebooks/blob/main/6-genai.ipynb) |
 | 7. Responsible AI | [7-ethics.ipynb](https://colab.research.google.com/github/ashishisme/AI-Learning-Mod-notebooks/blob/main/7-ethics.ipynb) |
 
 They use only libraries Colab already has and make no network calls of their own.
